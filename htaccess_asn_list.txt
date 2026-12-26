@@ -11,6 +11,7 @@ AS18779 - EGIHosting
 AS18978 - Enzu Inc
 AS24432 - Axiata (Bangladesh) Limited
 AS24757 - EthioNet
+AS24940 - Hetzner Online GmbH
 AS26548 - PureVoltage Hosting Inc.
 AS28146 - MHNET TELECOM
 AS28258 - VERO S.A
