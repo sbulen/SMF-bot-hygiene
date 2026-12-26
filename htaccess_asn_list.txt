@@ -7,6 +7,7 @@ AS11798 - Ace Data Centers, Inc.
 AS14061 - DigitalOcean, LLC
 AS14618 - Amazon.com, Inc.
 AS16509 - Amazon.com, Inc.
+AS18779 - EGIHosting
 AS18978 - Enzu Inc
 AS24432 - Axiata (Bangladesh) Limited
 AS24757 - EthioNet
